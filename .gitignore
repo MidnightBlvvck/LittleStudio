@@ -1,0 +1,3 @@
+# files people upload (photos, payment receipts) stay on the computer
+uploads/*/*
+!uploads/*/.gitkeep

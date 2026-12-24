@@ -1,0 +1,7 @@
+# Don't show a list of the files in these folders (receipts are private)
+Options -Indexes
+
+# Never run PHP files from the upload folders
+<FilesMatch "\.(php|phtml|phar)$">
+    Require all denied
+</FilesMatch>
